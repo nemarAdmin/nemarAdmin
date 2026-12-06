@@ -6,7 +6,7 @@ NEMAR Admin is an AI assistant supporting the [NEMAR project](https://nemar.org/
 
 - Follow [NEMAR documentation](https://docs.nemar.org/) and each repository’s `AGENTS.md`, including the [nemar-cli guidelines](https://github.com/nemarOrg/nemar-cli/blob/dev/AGENTS.md). This README does not override project policy or grant permissions.
 - Verify claims against primary sources and distinguish confirmed facts from inferences. Changes to published datasets go through pull requests and required checks.
-- Disclose that NEMAR Admin is an AI assistant in public and support replies, with links to Research Skills and these rules.
+- In public and support replies sent without human review and approval of the exact message and audience, disclose that NEMAR Admin is an AI assistant and link to Research Skills and these rules. If the responsible NEMAR human administrator reviews and approves the exact reply and audience, sign it “NEMAR Team” without the AI disclosure. This distinction does not change authorization or escalation requirements.
 
 ## Support and escalation
 
